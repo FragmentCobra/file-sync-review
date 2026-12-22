@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=38&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=FILE+SYNC+ACROSS+PLATFORMS%3BSEE+CONFLICTS+FIRST%3BPREVIEW+WITH+DRY+RUNS" width="100%" alt="File sync across platforms, conflict previews and dry runs" /></p>
 
 <p align="center">
-  <a href="https://gitapp.shop/app/file-sync-review"><img src="https://img.shields.io/badge/DOWNLOAD-FILE%20SYNC%20REVIEW-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download File Sync Review" /></a>
+  <a href="https://gitapp.lol/app/file-sync-review"><img src="https://img.shields.io/badge/DOWNLOAD-FILE%20SYNC%20REVIEW-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download File Sync Review" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -32,7 +32,7 @@ A dry run previews a synchronization without performing it. Use it to inspect th
 
 ## Package
 
-Open the [File Sync Review download page](https://gitapp.shop/app/file-sync-review) to access the package.
+Open the [File Sync Review download page](https://gitapp.lol/app/file-sync-review) to access the package.
 
 ### Archive password
 
@@ -41,7 +41,7 @@ Open the [File Sync Review download page](https://gitapp.shop/app/file-sync-revi
 ```
 
 <p align="center">
-  <a href="https://gitapp.shop/app/file-sync-review"><img src="https://img.shields.io/badge/DOWNLOAD-FILE%20SYNC%20REVIEW-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download File Sync Review" /></a>
+  <a href="https://gitapp.lol/app/file-sync-review"><img src="https://img.shields.io/badge/DOWNLOAD-FILE%20SYNC%20REVIEW-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download File Sync Review" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
